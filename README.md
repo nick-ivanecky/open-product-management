@@ -134,6 +134,7 @@ Open-Product-Management is an amazing list for people who need a refresher in Pr
 - [ ] [Requirements are not](http://www.svpg.com/requirements-are-not/) - Marty Cagan
 - [ ] [Feed the beast](http://www.svpg.com/feed-the-beast/) - Marty Cagan
 - [ ] [The end of requirements](http://www.svpg.com/the-end-of-requirements/) - Marty Cagan
+- [ ] [Software Requirements Document Template](https://aidevplanner.com/software-requirements-document-template) - Free SRS template in Word, PDF and Excel with a filled example, no sign-up required.
 
 ## Roadmaps, Planning, and Prioritization
 - [ ] [The seven deadly sins of product planning](http://www.svpg.com/the-seven-deadly-sins-of-product-planning/) - Marty Cagan
