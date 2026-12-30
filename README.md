@@ -1,4 +1,6 @@
-<img src="https://raw.githubusercontent.com/tron1991/open-product-management/master/logo.png">
+<img src="https://raw.githubusercontent.com/nick-ivanecky/open-product-management/master/Open%20Product%20Management%20banner@1x.png">
+
+
 
 # Open Product Management
  
